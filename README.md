@@ -1,11 +1,19 @@
-> **CultureReset fork of [google/agentmesh](https://github.com/google/agentmesh).** SAM, a private network for AI agents: each node publishes tools, finds and calls what others publish, and carries a verifiable identity.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/google/agentmesh).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[google/agentmesh](https://github.com/google/agentmesh)** (default branch `main`). Upstream describes itself as: SAM, a private network for AI agents: each node publishes tools, finds and calls what others publish, and carries a verifiable identity.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `91ce584` (2026-09-22). Upstream `main` now has 854 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/google/agentmesh).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `df7a52f` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
